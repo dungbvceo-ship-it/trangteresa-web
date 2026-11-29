@@ -163,7 +163,7 @@
     var ans = {};
     var REC = {
       LT: ['Gói 1 · READ ME Nền tảng – 499.000đ', 'Sách lý thuyết và bản đồ lộ trình 31 blocks: hiểu vì sao và biết con đang ở đâu, làm gì tiếp theo. Nâng cấp lên gói cao hơn bất cứ lúc nào, hệ thống tự trừ số tiền đã trả.', 'LT'],
-      DUO: ['Gói 2 · READ ME Lớp học – 1.299.000đ', 'Thêm bộ giáo cụ file in theo 8 nhóm âm vị để vào lớp ngay trong tuần.', 'DUO'],
+      DUO: ['Gói 2 · READ ME Lớp học – 1.299.000đ', 'Thêm hệ thống thẻ + trò chơi (Nhận thức âm vị, Pink, Puzzle words, Blue, Green) để vào lớp ngay trong tuần.', 'DUO'],
       COMBO3: ['Gói 3 · READ ME Trọn bộ giáo viên – 1.699.000đ', 'Đủ lý thuyết, lộ trình, giáo cụ, Checklist từng trẻ và 1 buổi đào tạo online 2 giờ cùng giảng viên. Nếu sau đó trường đăng ký Gói Nhà trường, 1.699.000đ được trừ lại.', 'COMBO3'],
       FEW: ['Gói 3 cho trưởng nhóm, rồi Gói Nhà trường', 'Với 2–5 giáo viên: trưởng nhóm mua Gói 3 để dự buổi đào tạo online, sau đó trường đăng ký Gói Nhà trường – khoản đã trả được trừ vào học phí.', 'COMBO3'],
       SCHOOL: ['Gói 4 · READ ME Nhà trường', '4 Module đào tạo (8 giờ), giáo án 55 bài mẫu + 155 slide bài giảng, 3 tháng giám sát từ xa và bản quyền cho mọi giáo viên.', 'LEAD']
