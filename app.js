@@ -184,7 +184,7 @@
   }
   // ---------- Nhận xét thực tế (chỉ hiện khi có dữ liệu thật trong testimonials.json) ----------
   var ts = $('#nhan-xet');
-  if (ts) fetch('testimonials.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : []; }).then(function (list) {
+  if (ts && $('#testi')) fetch('testimonials.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : []; }).then(function (list) {
     if (!Array.isArray(list) || !list.length) return;
     var esc = function (t) { var d = document.createElement('div'); d.textContent = t || ''; return d.innerHTML; };
     $('#testi').innerHTML = list.map(function (t) {
@@ -193,6 +193,21 @@
     }).join('');
     ts.hidden = false;
   }).catch(function () {});
+  // ---------- Nhận tài liệu mẫu miễn phí ----------
+  var ff = $('#freeForm');
+  if (ff) ff.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var err = $('#freeErr'), b = ff.querySelector('button');
+    var d = { action: 'lead', kind: 'free', org: 'Nhận tài liệu mẫu', name: ff.name.value.trim(), phone: ff.phone.value.trim(), email: ff.email.value.trim(), note: 'Đăng ký nhận bài giáo án mẫu + Checklist nhóm 1 trên trang chủ', consent: ff.consent.checked };
+    if (!d.name) return (err.textContent = 'Vui lòng nhập họ tên.');
+    if (d.phone.replace(/\D/g, '').length < 9) return (err.textContent = 'Số điện thoại chưa đúng.');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) return (err.textContent = 'Email chưa đúng.');
+    if (!d.consent) return (err.textContent = 'Vui lòng đồng ý chính sách bảo mật.');
+    err.textContent = ''; b.disabled = true;
+    var done = function () { ff.hidden = true; $('#freeOk').hidden = false; };
+    api('POST', d).then(function (o) { if (!o.ok) throw new Error(o.error); done(); })
+      .catch(function (x) { if (x.message === 'NO_API') done(); else { err.textContent = x.message || 'Có lỗi, vui lòng thử lại.'; b.disabled = false; } });
+  });
   // ---------- Form đào tạo ----------
   var lf = $('#leadForm');
   if (lf) lf.addEventListener('submit', function (e) {

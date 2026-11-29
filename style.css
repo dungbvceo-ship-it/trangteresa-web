@@ -557,3 +557,64 @@ dl.bank dt{color:var(--muted)}dl.bank dd{margin:0;font-weight:700;overflow-wrap:
 .ph-mods .out{grid-column:1/-1;text-align:center;font-size:14px;color:var(--green);background:var(--green-50);border-radius:12px;padding:8px}
 .ph-mods .out small{font-weight:500}
 @media (max-width:420px){.ph-mods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ===== Trang bán hàng gọn (29/11) ===== */
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:6px 0 4px}
+.school-link{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 34px;padding:14px 20px;border-radius:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;text-decoration:none;font-size:15px}
+.school-link:hover{background:rgba(255,255,255,.2)}
+.school-link i{font-style:normal;font-weight:800;margin-left:auto}
+.school-hero{background:radial-gradient(1200px 600px at 85% 30%,#2a8a4c 0%,var(--green) 45%,#145a2b 100%)}
+.school-hero .wrap{padding-bottom:48px}
+.school-hero .hero-img img{border-radius:22px}
+#noi-dau .pains.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+/* Cảm nhận */
+.testi-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.testi-grid figure{margin:0}
+.t-photo{grid-column:span 1;grid-row:span 2;display:flex;flex-direction:column;gap:10px}
+.t-photo img{width:100%;height:100%;object-fit:cover;border-radius:22px;min-height:0}
+.t-photo figcaption{font-size:13px;color:var(--muted);text-align:center}
+.t-card{background:var(--cream);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:16px;position:relative}
+.t-card::before{content:"“";position:absolute;top:6px;right:18px;font-size:64px;line-height:1;color:var(--red);opacity:.18;font-weight:800}
+.t-card blockquote{margin:0;font-size:16px;line-height:1.6}
+.t-card.big{grid-column:span 2;background:#fff;box-shadow:var(--shadow-s)}
+.t-card.big blockquote{font-size:18px}
+.t-card figcaption{margin-top:auto;display:flex;flex-direction:column;font-size:14px;color:var(--muted)}
+.t-card figcaption b{color:var(--ink);font-size:15px}
+/* Bảng giá 3 gói */
+.pricing.three{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:20px;padding-top:14px;max-width:1080px;margin:0 auto}
+@media (min-width:981px){
+  .pricing.three{grid-template-rows:repeat(7,auto);row-gap:0}
+  .pricing.three .plan{grid-row:span 7;display:grid;grid-template-rows:subgrid;row-gap:12px}
+}
+.pricing.three .plan.hot{transform:none}
+.pricing.three .plan h3{font-size:20px}
+.pricing.three .plan .now{font-size:32px}
+.pricing.three .plan .save{align-self:start;justify-self:start;font-size:13px}
+.pricing.three .plan .btn{align-self:end}
+.reassure{display:flex;gap:10px;align-items:flex-start;max-width:1080px;margin:22px auto 0;background:var(--green-50);border-radius:16px;padding:14px 18px;font-size:15px}
+.reassure svg{flex-shrink:0;margin-top:2px}
+.buy3{list-style:none;padding:0;max-width:1080px;margin:16px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.buy3 li{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.buy3 .num{grid-row:span 2;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:800}
+.buy3 b{font-size:15px}.buy3 li>span:last-child{font-size:13px;color:var(--muted)}
+.free{max-width:1080px;margin:28px auto 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;background:linear-gradient(135deg,#FFF8EC,#FFF);border:1px dashed #E7B96A;border-radius:24px;padding:26px}
+.free h3{font-size:22px;margin:4px 0 6px;text-wrap:balance}
+.free p{margin:0;color:var(--muted)}
+.free-form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.free-form input[name=email],.free-form .check,.free-form .err,.free-form .btn{grid-column:1/-1}
+.free-form input{border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;background:#fff;min-width:0}
+.free-form .check{font-size:13px}
+.free-form .err{margin:0;color:var(--red);font-size:14px;min-height:0}
+.free-ok{display:flex;flex-direction:column;gap:6px;font-size:15px}
+.school-band{max-width:1080px;margin:20px auto 0;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--green);color:#fff;text-decoration:none;border-radius:18px;padding:16px 22px;font-size:15px}
+.school-band i{font-style:normal;font-weight:800;white-space:nowrap}
+@media (max-width:1100px){#noi-dau .pains.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:980px){
+  .pricing.three{grid-template-columns:1fr;max-width:520px}
+  .pricing.three .plan.hot{order:-1}
+  .testi-grid{grid-template-columns:1fr 1fr}.t-photo{grid-column:1/-1;grid-row:auto}.t-card.big{grid-column:1/-1}
+  .buy3,.free{grid-template-columns:1fr}
+}
+@media (max-width:620px){#noi-dau .pains.four,.testi-grid,.free-form{grid-template-columns:1fr}}
+.hero>.wrap:has(.school-link){display:block;padding-top:0}
+#top.hero:not(.school-hero) h1{font-size:clamp(32px,4vw,50px)}
