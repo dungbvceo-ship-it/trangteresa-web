@@ -163,8 +163,8 @@
     var ans = {};
     var REC = {
       LT: ['Gói 1 · READ ME Nền tảng – 499.000đ', 'Sách lý thuyết và bản đồ lộ trình 31 blocks: hiểu vì sao và biết con đang ở đâu, làm gì tiếp theo. Nâng cấp lên gói cao hơn bất cứ lúc nào, hệ thống tự trừ số tiền đã trả.', 'LT'],
-      DUO: ['Gói 2 · READ ME Lớp học – 1.299.000đ', 'Thêm hệ thống thẻ + trò chơi (Nhận thức âm vị, Pink, Puzzle words, Blue, Green) để vào lớp ngay trong tuần.', 'DUO'],
-      COMBO3: ['Gói 3 · READ ME Trọn bộ giáo viên – 1.699.000đ', 'Đủ lý thuyết, lộ trình, giáo cụ, Checklist từng trẻ và 1 buổi đào tạo online 2 giờ cùng giảng viên. Nếu sau đó trường đăng ký Gói Nhà trường, 1.699.000đ được trừ lại.', 'COMBO3'],
+      DUO: ['Gói 2 · READ ME Lớp học – 1.299.000đ', 'Thêm hệ thống giáo cụ số (thẻ + trò chơi: Nhận thức âm vị, Pink, Puzzle words, Blue, Green) – tải về, tự in để dùng trên lớp.', 'DUO'],
+      COMBO3: ['Gói 3 · READ ME Trọn bộ giáo viên – 1.699.000đ', 'Đủ sách, bản đồ lộ trình, giáo cụ số và Checklist số; tặng 1 buổi online 2 giờ hướng dẫn dùng bộ tài liệu. Nếu sau đó trường đăng ký Gói Nhà trường, 1.699.000đ được trừ lại.', 'COMBO3'],
       FEW: ['Gói 3 cho trưởng nhóm, rồi Gói Nhà trường', 'Với 2–5 giáo viên: trưởng nhóm mua Gói 3 để dự buổi đào tạo online, sau đó trường đăng ký Gói Nhà trường – khoản đã trả được trừ vào học phí.', 'COMBO3'],
       SCHOOL: ['Gói 4 · READ ME Nhà trường', '4 Module đào tạo (8 giờ), giáo án 55 bài mẫu + 155 slide bài giảng, 3 tháng giám sát từ xa và bản quyền cho mọi giáo viên.', 'LEAD']
     };
@@ -198,7 +198,7 @@
   if (ff) ff.addEventListener('submit', function (e) {
     e.preventDefault();
     var err = $('#freeErr'), b = ff.querySelector('button');
-    var d = { action: 'lead', kind: 'free', org: 'Nhận tài liệu mẫu', name: ff.name.value.trim(), phone: ff.phone.value.trim(), email: ff.email.value.trim(), note: 'Đăng ký nhận bài giáo án mẫu + Checklist nhóm 1 trên trang chủ', consent: ff.consent.checked };
+    var d = { action: 'lead', kind: 'free', org: 'Nhận tài liệu mẫu', name: ff.name.value.trim(), phone: ff.phone.value.trim(), email: ff.email.value.trim(), note: 'Đăng ký nhận 3 bài giáo án mẫu (PA1, PA3, PA17) + Checklist nhóm 1 trên trang chủ', consent: ff.consent.checked };
     if (!d.name) return (err.textContent = 'Vui lòng nhập họ tên.');
     if (d.phone.replace(/\D/g, '').length < 9) return (err.textContent = 'Số điện thoại chưa đúng.');
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) return (err.textContent = 'Email chưa đúng.');

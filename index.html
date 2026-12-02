@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>READ ME – Ngữ âm (Phonics) theo phương pháp Montessori 3–6 tuổi | Trang Teresa</title>
-<meta name="description" content="READ ME – chương trình Ngữ âm (Phonics) theo phương pháp Montessori cho trẻ 3–6 tuổi của Trang Teresa · English Tree Method. 6 tầng: triết lý, lộ trình 31 blocks, giáo cụ, giáo án, theo dõi từng trẻ và chuyển giao cho nhà trường.">
+<title>READ ME – Bộ tài liệu dạy Phonics theo Montessori cho giáo viên 3–6 tuổi | Trang Teresa</title>
+<meta name="description" content="READ ME – bộ tài liệu số dạy Phonics theo Montessori cho giáo viên tiếng Anh 3–6 tuổi, trường mầm non và trường Montessori: sách phương pháp, bản đồ lộ trình 296 bài, giáo cụ số, checklist từng trẻ.">
 <meta property="og:title" content="READ ME – Ngữ âm (Phonics) theo phương pháp Montessori 3–6 tuổi">
 <meta property="og:description" content="Trước khi trẻ đọc, trẻ cần biết mỗi con chữ “nói” gì. Chương trình READ ME của Trang Teresa.">
 <meta property="og:image" content="https://trangteresa.edu.vn/images/og-image.jpg">
@@ -16,25 +16,26 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="home.css?v=1">
 <script src="config.js?v=10"></script>
 <link rel="manifest" href="manifest.webmanifest">
 </head>
-<body>
-
 <body>
 
 <header class="topbar">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Trang Teresa – English Tree Method">
       <img src="images/logo.png" alt="English Tree Method" width="88" height="42">
-      <span>Trang Teresa<small>READ ME · Phonics Montessori 3–6 tuổi</small></span>
+      <span>Trang Teresa<small>READ ME · Bộ tài liệu Phonics Montessori 3–6 tuổi</small></span>
     </a>
-    <nav class="nav" aria-label="Điều hướng chính">
-      <a href="#chuong-trinh">Chương trình</a>
-      <a href="#xem-truoc">Xem trước</a>
-      <a href="#nhan-xet">Cảm nhận</a>
+    <button class="nav-btn" type="button" id="navBtn" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Danh mục</button>
+    <nav class="nav" id="nav" aria-label="Điều hướng chính">
+      <a href="#vi-sao">Vì sao Phonics</a>
+      <a href="#bo-tai-lieu">Bộ tài liệu</a>
+      <a href="#chon-theo-nhu-cau">Chọn theo nhu cầu</a>
       <a href="#bang-gia">Bảng giá</a>
+      <a href="#mien-phi">Mẫu miễn phí</a>
       <a href="nha-truong.html">Nhà trường</a>
       <a href="thu-vien.html">Thư viện của tôi</a>
       <a class="btn btn-red btn-sm" href="#bang-gia">Chọn gói</a>
@@ -44,266 +45,231 @@
 
 <main>
 <!-- 1. ĐẦU TRANG -->
-<section id="top" class="hero">
+<section id="top" class="x-hero">
   <div class="wrap">
-    <div class="hero-text">
-      <span class="pill">Chương trình READ ME · Montessori 3–6 tuổi · Song ngữ Anh – Việt</span>
-      <h1>Dạy trẻ 3–6 tuổi <em>tự đọc tiếng Anh</em> theo phương pháp Montessori</h1>
-      <p class="sub">Bộ tài liệu Ngữ âm (Phonics) viết cho giáo viên và phụ huynh Việt: hiểu phương pháp, có lộ trình 31 blocks, giáo cụ in sẵn và Checklist theo dõi từng trẻ – mở ra là dạy được ngay tuần này.</p>
-      <div class="hero-cta">
-        <a class="btn btn-white" href="#bang-gia">Chọn gói · từ 499.000đ</a>
-        <a class="btn btn-ghost" href="#xem-truoc">Xem trang mẫu</a>
-      </div>
-      <div class="ticks">
-        <span>✓ Mở thư viện ngay sau khi thanh toán</span>
-        <span>✓ Đọc trên điện thoại, không cần cài đặt</span>
-        <span>✓ Cập nhật miễn phí</span>
-      </div>
-    </div>
-    <div class="hero-img">
-      <img src="images/hero.jpg" alt="Cô Trang Teresa cùng một bé chơi trò túi đồ vật âm /m/" width="1672" height="941" fetchpriority="high">
-    </div>
-  </div>
-  <div class="wrap"><a class="school-link" href="nha-truong.html"><b>Bạn là chủ trường?</b> Xem Gói Nhà trường – giáo án, 4 Module đào tạo và 3 tháng giám sát <i aria-hidden="true">→</i></a></div>
-</section>
-
-<section class="strip" aria-label="Điểm nổi bật">
-  <div class="wrap">
-    <div><b>8 nhóm âm vị</b><span>từ âm đơn m · a · p đến âm ghép ai · ea · ch · ng</span></div>
-    <div><b>55 bài giáo án mẫu</b><span>20 bài Nhận thức âm vị + 35 bài kỹ năng đọc Pink, Blue, Green, Puzzle words</span></div>
-    <div><b>31 blocks</b><span>lộ trình theo dõi khoảng 3 năm học</span></div>
-    <div><b>2 ngôn ngữ</b><span>Anh – Việt trên cùng một trang</span></div>
-  </div>
-</section>
-
-<!-- 2. NỖI LO -->
-<section id="noi-dau" class="section bg-cream">
-  <div class="wrap">
-    <div class="head center">
-      <span class="eyebrow">Bạn có đang gặp điều này?</span>
-      <h2 class="h2">Muốn dạy trẻ đọc tiếng Anh, nhưng chưa có một lộ trình để bám vào</h2>
-    </div>
-    <div class="pains four">
-      <article class="pain t"><span class="pn">Giáo viên</span><h3>Trẻ thuộc bảng chữ cái nhưng chưa tự đọc được từ mới</h3><p class="q">Hát được bài phonics, nhận ra từ quen, nhưng gặp từ lạ vẫn đoán.</p><p class="a"><b>READ ME:</b> âm trước – chữ sau; ghép, tách âm bằng giáo cụ cầm nắm được; 31 blocks đi từng bước đến khi trẻ tự đọc.</p></article>
-      <article class="pain t"><span class="pn">Giáo viên</span><h3>Không chắc phát âm, sợ dạy sai cho trẻ</h3><p class="q">Ngại đứng lớp với âm /th/, /ng/, âm ngắn – âm dài.</p><p class="a"><b>READ ME:</b> song ngữ Anh – Việt, 8 nhóm âm vị từ dễ đến khó; Gói 3 có buổi đào tạo online 2 giờ cùng giảng viên.</p></article>
-      <article class="pain t"><span class="pn">Phụ huynh</span><h3>Muốn đồng hành cùng con ở nhà nhưng không biết bắt đầu từ đâu</h3><p class="q">Nhiều app và video, nhưng không biết thứ tự nào đúng với con.</p><p class="a"><b>READ ME:</b> sách lý thuyết tiếng Việt và bản đồ lộ trình cho biết con đang ở đâu, làm gì tiếp theo.</p></article>
-      <article class="pain t"><span class="pn">Giáo viên · phụ huynh</span><h3>Không biết trẻ học được gì, tiến bộ đến đâu</h3><p class="q">Học đều đặn nhưng không có thước đo rõ ràng.</p><p class="a"><b>READ ME:</b> Checklist từng trẻ ghi mốc trình độ, mức tiến bộ và còn bao xa để tới đích.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- 3. GIẢI PHÁP -->
-<section id="chuong-trinh" class="section">
-  <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Giải pháp · Chương trình READ ME</span>
-      <h2 class="h2">Ngữ âm (Phonics) – nền móng tiếng Anh của trẻ 3–6 tuổi</h2>
-      <p class="lead">Tiếng Anh gồm 4 học phần – <b>Ngữ âm</b> (Phonics), <b>Phát âm</b> (Pronunciation), <b>Từ vựng</b> (Vocabulary), <b>Ngữ pháp</b> (Grammar) – và 1 kỹ năng đầu ra là <b>Giao tiếp</b> (Communication). Ở độ tuổi 3–6, Ngữ âm là học phần cốt lõi: không chỉ giúp trẻ sẵn sàng vào lớp 1, mà còn tạo nền tảng cho năng lực <b>tự viết, tự đọc và tự học suốt đời</b>. READ ME dành trọn cho học phần này.</p>
-    </div>
-    <div class="phon">
-      <article class="ph-def">
-        <span class="gap-tag">Ngữ âm là gì?</span>
-        <p><b>Ngữ âm (Phonics)</b> là hệ thống quy tắc liên kết <b>âm</b> (âm vị – phoneme) với <b>chữ viết</b> (con chữ và tổ hợp chữ – grapheme) của tiếng Anh. Trẻ học nghe, tách và ghép âm; nhận ra chữ ghi từng âm; rồi dùng chính các quy tắc ấy để tự viết và tự đọc.</p>
-        <p class="ph-goal"><b>Mục tiêu:</b> là học phần cốt lõi – không chỉ giúp trẻ sẵn sàng vào lớp 1, mà tạo nền tảng cho năng lực tự viết, tự đọc và tự học suốt đời.</p>
-        <b class="ph-out">Đầu ra: trẻ tự viết và tự đọc được chữ cái, từ, cụm từ và câu đơn giản</b>
-        <ul class="ph-list">
-          <li><b>CVC</b><span>từ 3 âm: phụ âm – nguyên âm – phụ âm · <i>cat, map, sun</i></span></li>
-          <li><b>CCVC · CVCC</b><span>từ có cụm phụ âm ở đầu hoặc cuối · <i>frog, stop · lamp, milk</i></span></li>
-          <li><b>Tổ hợp chữ ghi âm</b><span>phụ âm ghép <i>sh, ch, th, ng</i> · nguyên âm ghép <i>ai, ea, oa, ee</i></span></li>
-          <li><b>Puzzle words</b><span>từ thông dụng không đọc theo quy tắc · <i>the, said, was</i></span></li>
-        </ul>
-      </article>
-      <article class="ph-gold">
-        <span class="gap-tag gold">Thời điểm vàng 3–6 tuổi</span>
-        <p>Đây là <b>giai đoạn nhạy cảm với ngôn ngữ</b> theo Montessori: trẻ thích lần tay tô theo nét chữ nhám, say mê hình dáng con chữ và những âm thanh chữ tạo ra. Nhu cầu nghe âm, viết rồi đọc lần lượt xuất hiện liên tiếp trong giai đoạn 3–6 – học Ngữ âm đúng lúc này, trẻ tiếp nhận tự nhiên và bền vững.</p>
-        <div class="ph-mods" aria-label="4 học phần và 1 kỹ năng đầu ra">
-          <span class="on">Ngữ âm<small>Phonics</small></span><span>Phát âm<small>Pronunciation</small></span><span>Từ vựng<small>Vocabulary</small></span><span>Ngữ pháp<small>Grammar</small></span>
-          <b class="out">→ Kỹ năng đầu ra: Giao tiếp <small>(Communication)</small></b>
-        </div>
-        <div class="ph-shift"><div><small>3–6 tuổi</small><b>Học để đọc</b><span>learn to read</span></div><i aria-hidden="true">→</i><div><small>Từ 6 tuổi</small><b>Đọc để học</b><span>read to learn</span></div></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- 4. XEM TRƯỚC -->
-<section id="xem-truoc" class="section bg-cream">
-  <div class="wrap">
-    <div class="head center">
-      <span class="eyebrow">Xem trước bên trong</span>
-      <h2 class="h2">Trang thật trong bộ tài liệu – bấm để xem lớn</h2>
-    </div>
-    <div class="tabs" role="tablist" aria-label="Chọn tài liệu xem mẫu">
-      <button class="tab" role="tab" aria-selected="true" data-tab="t-cl">Phonics Checklist</button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="t-lp">Giáo án mẫu & lộ trình</button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="t-gc">Giáo cụ</button>
-    </div>
-    <div class="shelf" id="t-cl">
-      <button class="sheet-thumb" type="button" data-zoom="images/checklist-bia.jpg" data-cap="Bìa: ảnh, tên và năm sinh của trẻ – mỗi trẻ một cuốn"><img src="images/checklist-bia.jpg" alt="Bìa Checklist" loading="lazy"><span><b>Bìa riêng từng trẻ</b>Dán ảnh, ghi tên</span></button>
-      <button class="sheet-thumb" type="button" data-zoom="images/cl-huong-dan.jpg" data-cap="Hướng dẫn dùng: cách ghi block, cách đánh tam giác, khi nào chuyển bài"><img src="images/cl-huong-dan.jpg" alt="Trang hướng dẫn dùng Checklist" loading="lazy"><span><b>Hướng dẫn 1 trang</b>Cô đọc 5 phút là dùng được</span></button>
-      <button class="sheet-thumb" type="button" data-zoom="images/cl-ban-do-block.jpg" data-cap="Bản đồ 31 blocks và thời lượng dự kiến của từng nhóm âm vị"><img src="images/cl-ban-do-block.jpg" alt="Bản đồ blocks" loading="lazy"><span><b>Bản đồ 31 blocks</b>Thời lượng dự kiến từng nhóm</span></button>
-      <button class="sheet-thumb" type="button" data-zoom="images/cl-nhom-1.jpg" data-cap="Nhóm 1 · m a p: từng bài, ngày bắt đầu, tiến độ, ngày hoàn thành"><img src="images/cl-nhom-1.jpg" alt="Checklist nhóm 1" loading="lazy"><span><b>Nhóm âm vị 1 · m a p</b>Mỗi bài một dòng theo dõi</span></button>
-      <button class="sheet-thumb" type="button" data-zoom="images/cl-nhom-5.jpg" data-cap="Nhóm 5 · c l u f và chuỗi Pink (Hồng) – những từ ghép đầu tiên"><img src="images/cl-nhom-5.jpg" alt="Checklist nhóm 5" loading="lazy"><span><b>Nhóm âm vị 5 · c l u f</b>Bắt đầu đọc chuỗi Pink</span></button>
-      <button class="sheet-thumb" type="button" data-zoom="images/cl-nhom-8.jpg" data-cap="Nhóm 8 · ai ea ch ng và phần mở rộng âm dài"><img src="images/cl-nhom-8.jpg" alt="Checklist nhóm 8" loading="lazy"><span><b>Nhóm âm vị 8 · ai ea ch ng</b>Đến khi trẻ đọc sách thật</span></button>
-    </div>
-    <div class="shelf wide" id="t-lp" hidden>
-      <button class="sheet-thumb" type="button" data-zoom="images/trang-bai-hoc.jpg" data-cap="Một bài giáo án mẫu: Mục tiêu · Cô làm · Cô nói · Nếu trẻ… · Chuyển bài khi"><img src="images/trang-bai-hoc.jpg" alt="Trang giáo án mẫu" loading="lazy"><span><b>Mỗi bài một trang</b>Cô làm – Cô nói song ngữ</span></button>
-      <button class="sheet-thumb" type="button" data-zoom="images/lo-trinh.jpg" data-cap="Bản đồ lộ trình: 8 nhóm âm vị, cầu nối sang các chuỗi Pink, Puzzle words, Blue, Green"><img src="images/lo-trinh.jpg" alt="Bản đồ lộ trình" loading="lazy"><span><b>Bản đồ lộ trình</b>8 nhóm âm vị theo độ tuổi</span></button>
-      <button class="sheet-thumb" type="button" data-zoom="images/checklist-hinh-anh.jpg" data-cap="Chuẩn bị giáo cụ cho nhóm âm vị 1 trước khi vào bài"><img src="images/checklist-hinh-anh.jpg" alt="Giáo cụ nhóm 1" loading="lazy"><span><b>Chuẩn bị giáo cụ</b>Thẻ tranh, thẻ từ, trò chơi</span></button>
-    </div>
-    <div class="shelf wide" id="t-gc" hidden>
-      <button class="sheet-thumb" type="button" data-zoom="images/ke-giao-cu.jpg" data-cap="Kệ giáo cụ theo nhóm âm vị"><img src="images/ke-giao-cu.jpg" alt="Kệ giáo cụ theo nhóm âm vị" loading="lazy"><span><b>Kệ giáo cụ</b>In, ép, lên kệ theo nhóm âm vị</span></button>
-    </div>
-
-  </div>
-</section>
-
-<!-- 5. CẢM NHẬN THỰC TẾ -->
-<section id="nhan-xet" class="section">
-  <div class="wrap">
-    <div class="head center">
-      <span class="eyebrow">Cảm nhận thực tế</span>
-      <h2 class="h2">Giáo viên nói gì sau khi học cùng cô Trang</h2>
-      <p class="lead">Trích thư tay và tin nhắn của học viên workshop “Chạm vào 5 học phần tiếng Anh” (16/9/2026) và khóa Phonics của English Tree Method.</p>
-    </div>
-    <div class="testi-grid">
-      <figure class="t-photo"><img src="images/workshop-chung-nhan.jpg" alt="Học viên workshop nhận chứng nhận cùng cô Trang Teresa" loading="lazy" width="1280" height="960"><figcaption>Học viên workshop ngày 16/9/2026 tại English Tree Method</figcaption></figure>
-      <figure class="t-card big"><blockquote>Dù đã học Montessori và áp dụng ngôn ngữ Montessori tiếng Việt vào lớp học được 10 năm, nhưng đến với lớp học của cô Trang, mình thực sự ấn tượng với cách sắp xếp khoa học, đẹp của các góc học tập. Mọi thứ được tổng hợp lại rõ ràng, dễ nhìn, khoa học – tôi tin rằng sẽ rất hiệu quả cho tất cả giáo viên và trẻ em làm việc ở đây!</blockquote><figcaption><b>Trần Thị Hải Phương</b><span>Giáo viên Montessori, 10 năm kinh nghiệm</span></figcaption></figure>
-      <figure class="t-card"><blockquote>Khóa học đã mang lại cho mình nhiều kiến thức chuyên môn về phonics mà một giáo viên tay ngang như mình đang rất cần. Thực sự cảm thấy biết ơn ạ.</blockquote><figcaption><b>Học viên khóa Phonics</b><span>Giáo viên tiếng Anh</span></figcaption></figure>
-      <figure class="t-card"><blockquote>Mình rất cảm ơn cô đã hướng dẫn và chia sẻ những kiến thức và kinh nghiệm đáng giá. Cho mình thêm thật nhiều động lực để được chạm vào trẻ và đi cùng trẻ một cách thật happy cùng nhau.</blockquote><figcaption><b>Nguyễn Thị Phương Thảo</b><span>Casa Dei Bambini Nam Định</span></figcaption></figure>
-      <figure class="t-card"><blockquote>Thời gian tuy ngắn, nhưng em học hỏi được vô cùng nhiều điều mới mẻ. Em rất hy vọng sẽ có thêm nhiều buổi workshop ý nghĩa như vậy.</blockquote><figcaption><b>Nguyễn Thị Thùy Dương</b><span>Học viên workshop</span></figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- 6. TÁC GIẢ -->
-<section class="section bg-cream">
-  <div class="wrap author">
-    <img src="images/workshop-lop.jpg" alt="Cô Trang Teresa hướng dẫn giáo viên thực hành giáo cụ Montessori" loading="lazy" width="1280" height="960">
     <div class="txt">
-      <span class="eyebrow">Tác giả</span>
-      <h2 class="h2">Cô Trang Teresa · English Tree Method</h2>
-      <p class="lead">Tài liệu được đúc rút từ hai nguồn: lý thuyết và triết lý Montessori qua công việc biên phiên dịch cho các khóa đào tạo giáo viên 3–6 quốc tế, và những gì cô làm thật mỗi ngày trong lớp – quan sát trẻ, thử, sai, tự sửa, rồi thử lại.</p>
-      <p class="muted">Những người thầy đầu tiên của cô là cô Normi Son – Giám đốc chuyên môn Viện Montessori Việt Nam (MIV), MIV và Hiệp hội Montessori Hoa Kỳ (AMS).</p>
-      <p class="quote">“Trước khi trẻ viết, trẻ cần nghe. Trước khi trẻ đọc, trẻ cần biết mỗi con chữ ‘nói’ gì.”</p>
-    </div>
-  </div>
-</section>
-
-<!-- 7. BẢNG GIÁ -->
-<section id="bang-gia" class="section">
-  <div class="wrap">
-    <div class="head center">
-      <span class="eyebrow">Bảng giá</span>
-      <h2 class="h2">Chọn gói READ ME phù hợp với bạn</h2>
-      <p class="lead">Mua một lần, dùng lâu dài, cập nhật miễn phí. Đã mua gói thấp, nâng cấp chỉ trả phần chênh.</p>
-    </div>
-    <div class="pricing three">
-      <article class="plan">
-        <span class="tag">Gói 1</span>
-        <h3>READ ME Nền tảng</h3>
-        <p class="for">Hiểu phương pháp và lộ trình trước khi bắt tay vào lớp.</p>
-        <div class="p"><span class="now">499.000đ</span></div>
-        <span class="save soft">Phù hợp phụ huynh, cô muốn tìm hiểu trước</span>
-        <ul>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E7B3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Sách lý thuyết (triết lý, phương pháp)</span></li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E7B3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Bản đồ lộ trình 31 blocks</span></li>
-          <li class="no">Hệ thống thẻ + trò chơi</li>
-          <li class="no">Checklist từng trẻ</li>
-          <li class="no">Đào tạo online 2 giờ</li>
-        </ul>
-        <button class="btn btn-line" data-buy="LT">Chọn Gói 1</button>
-      </article>
-      <article class="plan">
-        <span class="tag">Gói 2</span>
-        <h3>READ ME Lớp học</h3>
-        <p class="for">Có giáo cụ để vào lớp ngay trong tuần.</p>
-        <div class="p"><span class="now">1.299.000đ</span><span class="was">1.489.000đ</span></div>
-        <span class="save">Tiết kiệm 190.000đ</span>
-        <ul>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E7B3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Toàn bộ Gói 1</span></li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E7B3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Hệ thống thẻ + trò chơi (Nhận thức âm vị, Pink, Puzzle words, Blue, Green)</span></li>
-          <li class="no">Checklist từng trẻ</li>
-          <li class="no">Đào tạo online 2 giờ</li>
-        </ul>
-        <button class="btn btn-dark" data-buy="DUO">Chọn Gói 2</button>
-      </article>
-      <article class="plan hot">
-        <span class="badge">Được chọn nhiều nhất</span>
-        <span class="tag">Gói 3</span>
-        <h3>READ ME Trọn bộ giáo viên</h3>
-        <p class="for">Đủ công cụ dạy, theo dõi từng trẻ và có giảng viên hướng dẫn.</p>
-        <div class="p"><span class="now">1.699.000đ</span><span class="was">2.288.000đ</span></div>
-        <span class="save">Tiết kiệm 589.000đ · chỉ hơn Gói 2 400.000đ</span>
-        <ul>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E7B3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span>Toàn bộ Gói 2</span></li>
-          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E7B3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b>Checklist từng trẻ</b> (bản in + Checklist số)</span></li>
-          <li class="gift"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C40102" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v9H5v-9M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg><span><b>Đào tạo online 2 giờ</b><small>Theo lịch tháng của giảng viên Trang Teresa</small></span></li>
-        </ul>
-        <button class="btn btn-red" data-buy="COMBO3">Chọn Gói 3</button>
-      </article>
-    </div>
-    <p class="reassure"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E7B3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span><b>Hoàn 100%</b> nếu không mở được tài liệu do lỗi hệ thống quá 48 giờ · mua nhầm gói được đổi trong 7 ngày · đọc trên 2 thiết bị, tên bạn in trên từng trang. <a href="chinh-sach.html#hoan-tien">Chính sách hoàn tiền</a></span></p>
-    <ol class="buy3">
-      <li><span class="num">1</span><b>Chọn gói, điền thông tin</b><span>Họ tên, số điện thoại, email nhận tài liệu</span></li>
-      <li><span class="num">2</span><b>Quét mã VietQR</b><span>Mã có sẵn số tiền và nội dung chuyển khoản</span></li>
-      <li><span class="num">3</span><b>Mở thư viện ngay</b><span>Email kèm nút mở thư viện đến trong 1–2 phút</span></li>
-    </ol>
-    <div class="free" id="mien-phi">
-      <div class="free-txt">
-        <span class="eyebrow">Chưa sẵn sàng mua?</span>
-        <h3>Nhận miễn phí 1 bài giáo án mẫu + Checklist nhóm âm vị 1</h3>
-        <p>Dùng thử ngay với trẻ trong lớp hoặc ở nhà. Gửi qua email trong vài phút.</p>
+      <span class="x-eyebrow">READ ME · Phonics theo phương pháp Montessori · Song ngữ Anh – Việt</span>
+      <h1>Bộ công cụ dạy <em>Phonics</em> cho giáo viên tiếng Anh 3–6 tuổi</h1>
+      <p class="sub">Sách phương pháp, bản đồ lộ trình 296 bài, hệ thống giáo cụ số và checklist theo dõi từng trẻ – để thầy cô biết <b>trẻ đang ở đâu, dạy gì tiếp theo và dạy như thế nào</b>.</p>
+      <div class="who" aria-label="Dành cho">
+        <span>Giáo viên tiếng Anh mầm non</span><span>Trường mầm non</span><span>Trường Montessori</span>
       </div>
-      <form id="freeForm" class="free-form" novalidate>
-        <input name="name" placeholder="Họ tên" autocomplete="name" required>
-        <input name="phone" type="tel" placeholder="Số điện thoại / Zalo" autocomplete="tel" inputmode="tel" required>
-        <input name="email" type="email" placeholder="Email nhận tài liệu" autocomplete="email" required>
-        <label class="check"><input type="checkbox" name="consent" required><span>Tôi đồng ý nhận tài liệu và tư vấn theo <a href="chinh-sach.html#bao-mat" target="_blank">chính sách bảo mật</a>.</span></label>
-        <p class="err" id="freeErr" role="alert"></p>
-        <button class="btn btn-green" type="submit">Gửi tài liệu cho tôi</button>
+      <div class="cta-row">
+        <a class="btn btn-red" href="#bo-tai-lieu">Xem bộ tài liệu</a>
+        <a class="btn btn-outline" href="#bang-gia">Bảng giá · từ 499.000đ</a>
+      </div>
+      <p class="note-digital"><span aria-hidden="true">ⓘ</span><span>READ ME là <b>bộ tài liệu số</b> để thầy cô tự triển khai – không phải khóa học video. Mở thư viện ngay sau khi thanh toán; giáo cụ và checklist tải về để tự in.</span></p>
+    </div>
+    <div class="visual" aria-hidden="true">
+      <img class="book" src="images/m-sach-bia.jpg" alt="" width="910" height="1287">
+      <img class="page" src="images/m-ga-pa1.jpg" alt="" width="1158" height="1638">
+      <img class="cards" src="images/m-gc-bo-the.jpg" alt="" width="1200" height="459">
+    </div>
+  </div>
+  <div class="wrap" style="padding-bottom:40px">
+    <div class="stats">
+      <div><b>322</b><span>trang sách phương pháp song ngữ</span></div>
+      <div><b>296</b><span>bài trong 31 blocks lộ trình</span></div>
+      <div><b>32</b><span>bộ thẻ giáo cụ số theo tiến trình</span></div>
+      <div><b>8</b><span>giai đoạn từ nghe âm đến đọc trôi chảy</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. VÌ SAO PHONICS -->
+<section id="vi-sao" class="x-sec">
+  <div class="wrap">
+    <div class="x-head c">
+      <span class="x-eyebrow">Vì sao bắt đầu từ Phonics</span>
+      <h2>Phonics là chìa khóa để trẻ tự đọc tiếng Anh – và 3–6 tuổi là thời điểm vàng</h2>
+      <p>Trẻ thuộc bảng chữ cái, hát được bài tiếng Anh nhưng gặp từ mới vẫn đoán. Thiếu mắt xích ở giữa chính là Phonics: nối âm với chữ.</p>
+    </div>
+    <div class="whyx">
+      <article>
+        <div class="ic" style="background:var(--red)">1</div>
+        <h3>Phonics là gì?</h3>
+        <p>Là cách dạy trẻ nối <b>âm</b> với <b>chữ</b>, rồi ghép âm thành từ. Nắm quy tắc, trẻ tự đọc được cả những từ chưa từng học.</p>
+        <div class="blend" aria-label="c cộng a cộng t thành cat"><i>c</i>+<i class="v">a</i>+<i>t</i>=<span style="color:var(--red)">cat</span></div>
+        <p>Đầu ra: từ CVC (cat, sun) → cụm phụ âm (frog, milk) → âm ghép (sh, ai, ee) → câu và truyện ngắn.</p>
+      </article>
+      <article>
+        <div class="ic" style="background:var(--gold)">2</div>
+        <h3>Thời điểm vàng 3–6 tuổi</h3>
+        <p>Montessori gọi đây là <b>giai đoạn nhạy cảm với ngôn ngữ</b>: trẻ say mê âm thanh, con chữ và tiếp nhận tự nhiên, bền vững.</p>
+        <p>Nghiên cứu về tiếp thu ngôn ngữ thứ hai cũng cho thấy: trẻ tiếp xúc ngoại ngữ càng sớm, khả năng phát âm và cảm nhận ngôn ngữ càng gần người bản ngữ.</p>
+        <p class="src">Montessori, <i>The Absorbent Mind</i>; Johnson &amp; Newport (1989); Flege (1995).</p>
+      </article>
+      <article>
+        <div class="ic" style="background:var(--green)">3</div>
+        <h3>Được nghiên cứu chứng minh</h3>
+        <p>Báo cáo của Hội đồng Đọc Quốc gia Hoa Kỳ kết luận: dạy Phonics <b>có hệ thống</b> giúp trẻ đọc tốt hơn rõ rệt, hiệu quả nhất khi bắt đầu sớm. Anh Quốc chọn Phonics làm cách dạy đọc chính cho trẻ nhỏ.</p>
+        <p>READ ME đi đúng hướng đó: có lộ trình, có thứ tự, có thước đo.</p>
+        <p class="src">National Reading Panel (Hoa Kỳ, 2000); Rose Review (Anh Quốc, 2006).</p>
+      </article>
+    </div>
+    <div class="modules" aria-label="4 học phần tiếng Anh và kỹ năng đầu ra">
+      <span class="core">Phonics · Ngữ âm</span><em>+</em><span>Pronunciation · Phát âm</span><em>+</em><span>Vocabulary · Từ vựng</span><em>+</em><span>Grammar · Ngữ pháp</span><em>→</em><span class="out">Communication · Giao tiếp</span>
+    </div>
+    <p class="menu-note">Phonics là học phần cốt lõi: không chỉ giúp trẻ sẵn sàng vào lớp 1, mà tạo nền cho năng lực tự đọc, tự viết, tự học – từ <b>học để đọc</b> đến <b>đọc để học</b>.</p>
+  </div>
+</section>
+
+<!-- 3. BỘ TÀI LIỆU -->
+<section id="bo-tai-lieu" class="x-sec alt">
+  <div class="wrap">
+    <div class="x-head c">
+      <span class="x-eyebrow">Menu READ ME · 6 tài liệu số</span>
+      <h2>Thầy cô nhận được gì?</h2>
+      <p>Từ sách giúp hiểu phương pháp đến bản đồ lộ trình, giáo cụ, checklist, giáo án và bài giảng. Bấm vào ảnh để xem trang thật, hoặc mở video lật trang.</p>
+    </div>
+    <div class="menu">
+<article class="prd" id="sp-1"><span class="no">1</span><button class="thumb" type="button" data-gal='[[&quot;images/m-sach-bia.jpg&quot;, &quot;Bìa sách Montessori Phonics Foundation&quot;], [&quot;images/m-sach-lo-trinh.jpg&quot;, &quot;Lộ trình phát triển ngôn ngữ từ nghe – nói đến đọc – viết&quot;], [&quot;images/m-sach-giai-doan.jpg&quot;, &quot;Bảng tổng quan các giai đoạn: kỹ năng, giáo cụ, đầu ra&quot;], [&quot;images/m-sach-giao-cu.jpg&quot;, &quot;Hình ảnh giáo cụ minh hoạ cho từng hoạt động&quot;], [&quot;images/m-sach-pink.jpg&quot;, &quot;Chương Pink Series: đọc và viết từ CVC&quot;]]' aria-label="Xem 5 trang mẫu: Sách lý thuyết và triết lý dạy Phonics"><img src="images/m-sach-bia.jpg" alt="Bìa sách Montessori Phonics Foundation" loading="lazy" width="600" height="450"><span class="cnt">Xem 5 trang mẫu</span></button><div class="body"><h3>Sách lý thuyết và triết lý dạy Phonics</h3><div class="spec">322 trang · song ngữ Anh – Việt · bản số</div><p>Phonics là gì, nằm ở đâu trong bức tranh tiếng Anh của trẻ và vận dụng nguyên lý Montessori ra sao. Lộ trình 8 giai đoạn: dấu hiệu trẻ sẵn sàng, mục tiêu đầu ra và việc giáo viên cần làm.</p><div class="acts"><button type="button" data-galfrom="sp-1">Xem trang mẫu</button><a href="https://drive.google.com/file/d/1qHYPf3T13MOq0uNTV4sJfz-126ZroiRA/view" target="_blank" rel="noopener">▶ Video lật trang</a></div><div class="in"><span>Gói 1</span><span>Gói 2</span><span>Gói 3</span><span>Gói 4</span></div></div></article>
+<article class="prd" id="sp-2"><span class="no">2</span><button class="thumb" type="button" data-gal='[[&quot;images/m-ban-do-block.jpg&quot;, &quot;Bản đồ 31 blocks: nhóm âm × chuỗi kỹ năng&quot;], [&quot;images/lo-trinh.jpg&quot;, &quot;Các làn đọc Pink – Blue – Green theo thời gian&quot;], [&quot;images/m-cl-ban-do.jpg&quot;, &quot;Thời lượng dự kiến cho từng block&quot;]]' aria-label="Xem 3 trang mẫu: Bản đồ lộ trình READ ME"><img src="images/m-ban-do-block.jpg" alt="Bản đồ 31 blocks: nhóm âm × chuỗi kỹ năng" loading="lazy" width="600" height="450"><span class="cnt">Xem 3 trang mẫu</span></button><div class="body"><h3>Bản đồ lộ trình READ ME</h3><div class="spec">10 trang · 296 bài · 31 blocks · bản số</div><p>Nhìn toàn bộ hành trình từ âm /m/ đầu tiên đến khi trẻ đọc thầm thẻ mệnh lệnh. Biết trẻ đang ở block nào, dạy bài gì tiếp theo và còn bao lâu để đi hết lộ trình.</p><div class="acts"><button type="button" data-galfrom="sp-2">Xem trang mẫu</button><a href="https://drive.google.com/file/d/1QzfaiRRVEW7FQjj7gdVpkrl1C2S5ArSd/view" target="_blank" rel="noopener">▶ Video lật trang</a></div><div class="in"><span>Gói 1</span><span>Gói 2</span><span>Gói 3</span><span>Gói 4</span></div></div></article>
+<article class="prd" id="sp-3"><span class="no">3</span><button class="thumb" type="button" data-gal='[[&quot;images/m-gc-bo-the.jpg&quot;, &quot;Một số bộ thẻ trong hệ thống giáo cụ số&quot;], [&quot;images/m-gc-the-tranh.jpg&quot;, &quot;Pink series · thẻ tranh – từ&quot;], [&quot;images/m-gc-pink.jpg&quot;, &quot;Pink series · thẻ kiểm soát&quot;], [&quot;images/m-gc-puzzle.jpg&quot;, &quot;Puzzle words · từ đố kèm câu ví dụ&quot;], [&quot;images/m-gc-blue.jpg&quot;, &quot;Blue series · cụm từ&quot;], [&quot;images/m-gc-pink-phrase.jpg&quot;, &quot;Pink series · cụm từ&quot;]]' aria-label="Xem 6 trang mẫu: Hệ thống giáo cụ số"><img src="images/m-gc-bo-the.jpg" alt="Một số bộ thẻ trong hệ thống giáo cụ số" loading="lazy" width="600" height="450"><span class="cnt">Xem 6 trang mẫu</span></button><div class="body"><h3>Hệ thống giáo cụ số</h3><div class="spec">32 bộ thẻ · file số để tự in</div><p>Thẻ tranh, thẻ từ, thẻ cụm từ và trò chơi đi đúng tiến trình Phonics: Nhận thức âm vị, Pink, Puzzle words, Blue, Green. Mã màu chữ thống nhất, cỡ chữ hợp với trẻ mới đọc.</p><div class="acts"><button type="button" data-galfrom="sp-3">Xem trang mẫu</button><a href="https://drive.google.com/file/d/1Eamy845SHxKaa9ZiCBY6VHGioGGXvojd/view" target="_blank" rel="noopener">▶ Video lật trang</a></div><div class="in"><span>Gói 2</span><span>Gói 3</span><span>Gói 4</span></div></div></article>
+<article class="prd" id="sp-4"><span class="no">4</span><button class="thumb" type="button" data-gal='[[&quot;images/m-cl-bia.jpg&quot;, &quot;Bìa checklist riêng của từng trẻ&quot;], [&quot;images/m-cl-nhom1.jpg&quot;, &quot;Checklist nhóm âm 1 · m a p&quot;], [&quot;images/cl-nhom-5.jpg&quot;, &quot;Checklist nhóm âm 5 · c l u f&quot;], [&quot;images/cl-nhom-8.jpg&quot;, &quot;Checklist nhóm âm 8 · ai ea ch ng&quot;]]' aria-label="Xem 4 trang mẫu: Phonics Checklist"><img src="images/m-cl-bia.jpg" alt="Bìa checklist riêng của từng trẻ" loading="lazy" width="600" height="450"><span class="cnt">Xem 4 trang mẫu</span></button><div class="body"><h3>Phonics Checklist</h3><div class="spec">11 trang · bản số · đánh dấu trên ứng dụng</div><p>Bám theo từng block trong lộ trình. Đánh dấu nội dung trẻ đã làm được, xem lại tiến độ từng em và chuẩn bị hoạt động phù hợp cho buổi sau.</p><div class="acts"><button type="button" data-galfrom="sp-4">Xem trang mẫu</button><a href="https://drive.google.com/file/d/1ofogrdRJmxngParwxl-0wAYjU66_PC5q/view" target="_blank" rel="noopener">▶ Video lật trang</a></div><div class="in"><span>Gói 3</span><span>Gói 4</span></div></div></article>
+<article class="prd school" id="sp-5"><span class="no">5</span><button class="thumb" type="button" data-gal='[[&quot;images/m-ga-pa1.jpg&quot;, &quot;PA 1 · Meet the Bag – làm quen túi âm m&quot;], [&quot;images/m-ga-pa3.jpg&quot;, &quot;PA 3 · I Spy – chọn vật có âm đầu /m/&quot;], [&quot;images/m-ga-pa17.jpg&quot;, &quot;PA 17 · Pair Up – ghép cặp thẻ cùng âm đầu&quot;]]' aria-label="Xem 3 trang mẫu: Bộ giáo án thực hành Hands Time"><img src="images/m-ga-pa1.jpg" alt="PA 1 · Meet the Bag – làm quen túi âm m" loading="lazy" width="600" height="450"><span class="cnt">Xem 3 trang mẫu</span></button><div class="body"><h3>Bộ giáo án thực hành Hands Time</h3><div class="spec">55 bài mẫu · 100 trang · bản số</div><p>Mỗi bài: mục tiêu, giáo cụ cần chuẩn bị, cô làm gì, cô nói gì và dấu hiệu trẻ sẵn sàng học bài tiếp. Giúp giáo viên tự triển khai các bài tương tự trong lộ trình 296 bài.</p><div class="acts"><button type="button" data-galfrom="sp-5">Xem trang mẫu</button><a href="https://drive.google.com/file/d/1_TvKN8Dq0a8WedWwMxTjfTaDGRw05vN-/view" target="_blank" rel="noopener">▶ Video lật trang</a></div><div class="in"><span class="sch">Chỉ có trong Gói 4 · Nhà trường</span></div></div></article>
+<article class="prd school" id="sp-6"><span class="no">6</span><div class="thumb" style="cursor:default"><div class="ppt"><div style="background:#E35A8F">Stage 1</div><div style="background:#F08A24">Stage 2</div><div style="background:#2E6FD8">Stage 3</div><div style="background:#16A3A3">Stage 4</div><div style="background:#1E7B3C">Stage 5</div><div style="background:#7A4CC2">Stage 6</div></div></div><div class="body"><h3>Bài giảng điện tử READ ME buổi chiều</h3><div class="spec">PowerPoint · 6 stages · 115 tiết · 30–35 phút/tiết</div><p>Dành cho giờ học nhóm buổi chiều với trẻ gần nhau về tuổi và trình độ, chạy song song với tiến trình Montessori cá nhân hóa buổi sáng.</p><div class="acts"><a href="https://drive.google.com/file/d/1NlGpJ_Nlw9EZk0N3mIIJyJQYN6oLDjy6/view" target="_blank" rel="noopener">▶ Video lật trang</a></div><div class="in"><span class="sch">Chỉ có trong Gói 4 · Nhà trường</span></div></div></article>
+    </div>
+    <p class="menu-note">Tài liệu 1–4 có trong Gói 1–3 cho giáo viên. Tài liệu 5–6 dành cho trường triển khai đồng bộ (Gói 4).</p>
+  </div>
+</section>
+
+<!-- 4. CHỌN THEO NHU CẦU -->
+<section id="chon-theo-nhu-cau" class="x-sec">
+  <div class="wrap">
+    <div class="x-head c">
+      <span class="x-eyebrow">Chọn theo nhu cầu</span>
+      <h2>Thầy cô đang cần gì nhất?</h2>
+      <p>Chọn một nhu cầu, hệ thống gợi ý gói phù hợp và cho thấy rõ gói đó gồm những tài liệu nào.</p>
+    </div>
+    <div class="need">
+      <div class="need-list" role="tablist" aria-label="Nhu cầu">
+        <button type="button" role="tab" data-need="1" aria-selected="false"><span class="r"></span><span><b>Hiểu phương pháp và lộ trình trước</b><small>Tôi muốn nắm Phonics Montessori trước khi đầu tư học liệu</small></span></button>
+        <button type="button" role="tab" data-need="2" aria-selected="false"><span class="r"></span><span><b>Có học liệu để dùng trên lớp</b><small>Tôi cần thẻ, trò chơi đúng tiến trình để in và dạy</small></span></button>
+        <button type="button" role="tab" data-need="3" aria-selected="true"><span class="r"></span><span><b>Dạy bài bản và theo dõi từng trẻ</b><small>Tôi cần đủ công cụ, biết rõ tiến độ của từng em</small></span></button>
+        <button type="button" role="tab" data-need="4" aria-selected="false"><span class="r"></span><span><b>Triển khai cho cả trường</b><small>Trường mầm non, trường Montessori, trung tâm</small></span></button>
+      </div>
+      <div class="need-out" id="needOut" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. BẢNG GIÁ -->
+<section id="bang-gia" class="x-sec alt">
+  <div class="wrap">
+    <div class="x-head c">
+      <span class="x-eyebrow">Bảng giá</span>
+      <h2>So sánh 4 gói READ ME</h2>
+      <p>Mua một lần, dùng lâu dài. Bấm tên từng tài liệu để xem trang mẫu.</p>
+    </div>
+<div class="cmp-wrap"><table class="cmp"><thead><tr><th scope="col">Có gì trong từng gói<br><small style="font-weight:500">Bấm tên tài liệu để xem trang mẫu</small></th><th scope="col" class=""><span class="pn">Gói 1</span><span class="pt">READ ME Nền tảng</span><span class="pp">499.000đ</span><button class="btn btn-outline" type="button" data-buy="LT">Chọn Gói 1</button></th><th scope="col" class=""><span class="pn">Gói 2</span><span class="pt">READ ME Lớp học</span><span class="pp">1.299.000đ</span><button class="btn btn-outline" type="button" data-buy="DUO">Chọn Gói 2</button></th><th scope="col" class="hot"><span class=badge>Chọn nhiều nhất</span><br><span class="pn">Gói 3</span><span class="pt">READ ME Trọn bộ giáo viên</span><span class="pp">1.699.000đ</span><button class="btn btn-red" type="button" data-buy="COMBO3">Chọn Gói 3</button></th><th scope="col" class=""><span class="pn">Gói 4</span><span class="pt">READ ME Nhà trường</span><span class="pp">Liên hệ</span><a class="btn btn-outline" href="nha-truong.html">Xem Gói Nhà trường</a></th></tr></thead><tbody><tr><th scope="row"><a href="#sp-1" data-goto>Sách lý thuyết và triết lý</a><small>322 trang song ngữ</small></th><td class=""><span class="y" aria-label="Có">✓</span></td><td class=""><span class="y" aria-label="Có">✓</span></td><td class="hot"><span class="y" aria-label="Có">✓</span></td><td class=""><span class="y" aria-label="Có">✓</span></td></tr><tr><th scope="row"><a href="#sp-2" data-goto>Bản đồ lộ trình 31 blocks</a><small>296 bài, 8 giai đoạn</small></th><td class=""><span class="y" aria-label="Có">✓</span></td><td class=""><span class="y" aria-label="Có">✓</span></td><td class="hot"><span class="y" aria-label="Có">✓</span></td><td class=""><span class="y" aria-label="Có">✓</span></td></tr><tr><th scope="row"><a href="#sp-3" data-goto>Hệ thống giáo cụ số</a><small>32 bộ thẻ, tự in</small></th><td class=""><span class="n" aria-label="Không">–</span></td><td class=""><span class="y" aria-label="Có">✓</span></td><td class="hot"><span class="y" aria-label="Có">✓</span></td><td class=""><span class="y" aria-label="Có">✓</span></td></tr><tr><th scope="row"><a href="#sp-4" data-goto>Phonics Checklist số</a><small>Theo dõi từng trẻ</small></th><td class=""><span class="n" aria-label="Không">–</span></td><td class=""><span class="n" aria-label="Không">–</span></td><td class="hot"><span class="y" aria-label="Có">✓</span></td><td class=""><span class="y" aria-label="Có">✓</span></td></tr><tr><th scope="row"><a href="#sp-5" data-goto>Bộ giáo án Hands Time</a><small>55 bài mẫu</small></th><td class=""><span class="n" aria-label="Không">–</span></td><td class=""><span class="n" aria-label="Không">–</span></td><td class="hot"><span class="n" aria-label="Không">–</span></td><td class=""><span class="y" aria-label="Có">✓</span></td></tr><tr><th scope="row"><a href="#sp-6" data-goto>Bài giảng điện tử buổi chiều</a><small>115 tiết PowerPoint</small></th><td class=""><span class="n" aria-label="Không">–</span></td><td class=""><span class="n" aria-label="Không">–</span></td><td class="hot"><span class="n" aria-label="Không">–</span></td><td class=""><span class="y" aria-label="Có">✓</span></td></tr><tr><th scope="row"><a href="#hoi-dap" data-goto>Buổi online hướng dẫn dùng bộ tài liệu</a><small>2 giờ, theo lịch chung</small></th><td class=""><span class="n" aria-label="Không">–</span></td><td class=""><span class="n" aria-label="Không">–</span></td><td class="hot"><span class="y" aria-label="Có">✓</span><span class="t">Quà tặng</span></td><td class=""><span class="y" aria-label="Có">✓</span><span class="t">Đào tạo 4 module</span></td></tr><tr><th scope="row"><a href="nha-truong.html" data-goto>Bản quyền toàn trường + 3 tháng đồng hành</a><small>Cho mọi giáo viên</small></th><td class=""><span class="n" aria-label="Không">–</span></td><td class=""><span class="n" aria-label="Không">–</span></td><td class="hot"><span class="n" aria-label="Không">–</span></td><td class=""><span class="y" aria-label="Có">✓</span></td></tr></tbody></table></div>
+<div class="pcs"><article class="pc"><div class="pn">Gói 1</div><h3>READ ME Nền tảng</h3><div class="pp">499.000đ</div><p class="fit">Hiểu phương pháp và lộ trình trước khi dạy.</p><ul><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#sp-1" data-goto>Sách lý thuyết và triết lý</a></span></li><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#sp-2" data-goto>Bản đồ lộ trình 31 blocks</a></span></li><li class="off"><span class="n" aria-label="Không">–</span><span><a href="#sp-3" data-goto>Hệ thống giáo cụ số</a></span></li><li class="off"><span class="n" aria-label="Không">–</span><span><a href="#sp-4" data-goto>Phonics Checklist số</a></span></li><li class="off"><span class="n" aria-label="Không">–</span><span><a href="#sp-5" data-goto>Bộ giáo án Hands Time</a></span></li><li class="off"><span class="n" aria-label="Không">–</span><span><a href="#sp-6" data-goto>Bài giảng điện tử buổi chiều</a></span></li><li class="off"><span class="n" aria-label="Không">–</span><span><a href="#hoi-dap" data-goto>Buổi online hướng dẫn dùng bộ tài liệu</a></span></li><li class="off"><span class="n" aria-label="Không">–</span><span><a href="nha-truong.html" data-goto>Bản quyền toàn trường + 3 tháng đồng hành</a></span></li></ul><button class="btn btn-outline" type="button" data-buy="LT">Chọn Gói 1</button></article><article class="pc"><div class="pn">Gói 2</div><h3>READ ME Lớp học</h3><div class="pp">1.299.000đ</div><p class="fit">Thêm giáo cụ số để in và dùng trên lớp.</p><ul><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#sp-1" data-goto>Sách lý thuyết và triết lý</a></span></li><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#sp-2" data-goto>Bản đồ lộ trình 31 blocks</a></span></li><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#sp-3" data-goto>Hệ thống giáo cụ số</a></span></li><li class="off"><span class="n" aria-label="Không">–</span><span><a href="#sp-4" data-goto>Phonics Checklist số</a></span></li><li class="off"><span class="n" aria-label="Không">–</span><span><a href="#sp-5" data-goto>Bộ giáo án Hands Time</a></span></li><li class="off"><span class="n" aria-label="Không">–</span><span><a href="#sp-6" data-goto>Bài giảng điện tử buổi chiều</a></span></li><li class="off"><span class="n" aria-label="Không">–</span><span><a href="#hoi-dap" data-goto>Buổi online hướng dẫn dùng bộ tài liệu</a></span></li><li class="off"><span class="n" aria-label="Không">–</span><span><a href="nha-truong.html" data-goto>Bản quyền toàn trường + 3 tháng đồng hành</a></span></li></ul><button class="btn btn-outline" type="button" data-buy="DUO">Chọn Gói 2</button></article><article class="pc hot"><span class=badge style="display:inline-block;background:var(--red);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:6px">Chọn nhiều nhất</span><div class="pn">Gói 3</div><h3>READ ME Trọn bộ giáo viên</h3><div class="pp">1.699.000đ</div><p class="fit">Đủ 4 tài liệu cho một giáo viên, có checklist theo dõi từng trẻ.</p><ul><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#sp-1" data-goto>Sách lý thuyết và triết lý</a></span></li><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#sp-2" data-goto>Bản đồ lộ trình 31 blocks</a></span></li><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#sp-3" data-goto>Hệ thống giáo cụ số</a></span></li><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#sp-4" data-goto>Phonics Checklist số</a></span></li><li class="off"><span class="n" aria-label="Không">–</span><span><a href="#sp-5" data-goto>Bộ giáo án Hands Time</a></span></li><li class="off"><span class="n" aria-label="Không">–</span><span><a href="#sp-6" data-goto>Bài giảng điện tử buổi chiều</a></span></li><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#hoi-dap" data-goto>Buổi online hướng dẫn dùng bộ tài liệu</a><span class="t">Quà tặng</span></span></li><li class="off"><span class="n" aria-label="Không">–</span><span><a href="nha-truong.html" data-goto>Bản quyền toàn trường + 3 tháng đồng hành</a></span></li></ul><button class="btn btn-red" type="button" data-buy="COMBO3">Chọn Gói 3</button></article><article class="pc"><div class="pn">Gói 4</div><h3>READ ME Nhà trường</h3><div class="pp">Liên hệ</div><p class="fit">Đủ 6 tài liệu, đào tạo và bản quyền cho cả trường.</p><ul><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#sp-1" data-goto>Sách lý thuyết và triết lý</a></span></li><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#sp-2" data-goto>Bản đồ lộ trình 31 blocks</a></span></li><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#sp-3" data-goto>Hệ thống giáo cụ số</a></span></li><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#sp-4" data-goto>Phonics Checklist số</a></span></li><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#sp-5" data-goto>Bộ giáo án Hands Time</a></span></li><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#sp-6" data-goto>Bài giảng điện tử buổi chiều</a></span></li><li class=""><span class="y" aria-label="Có">✓</span><span><a href="#hoi-dap" data-goto>Buổi online hướng dẫn dùng bộ tài liệu</a><span class="t">Đào tạo 4 module</span></span></li><li class=""><span class="y" aria-label="Có">✓</span><span><a href="nha-truong.html" data-goto>Bản quyền toàn trường + 3 tháng đồng hành</a></span></li></ul><a class="btn btn-outline" href="nha-truong.html">Xem Gói Nhà trường</a></article></div>
+    <p class="price-note">Tất cả là <b>tài liệu số</b>. Giáo cụ và checklist là file để thầy cô tự in, cắt, ép. Khóa đào tạo giáo viên của English Tree Method là chương trình riêng, không bán trên trang này.</p>
+    <div class="perks">
+      <div><b>✓</b><span>Mở thư viện ngay sau khi thanh toán</span></div>
+      <div><b>✓</b><span>Đọc trên điện thoại, máy tính bảng, máy tính</span></div>
+      <div><b>✓</b><span>Nâng cấp gói: chỉ trả phần chênh lệch</span></div>
+      <div><b>✓</b><span>Cập nhật nội dung miễn phí</span></div>
+    </div>
+    <div class="buy-steps">
+      <div><span><b>Chọn gói, điền thông tin</b>Họ tên, số điện thoại, email nhận tài liệu</span></div>
+      <div><span><b>Quét mã VietQR</b>Mã có sẵn số tiền và nội dung chuyển khoản</span></div>
+      <div><span><b>Mở thư viện</b>Email kèm nút mở thư viện đến trong 1–2 phút</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. CẢM NHẬN -->
+<section id="nhan-xet" class="x-sec">
+  <div class="wrap">
+    <div class="x-head c">
+      <span class="x-eyebrow">Cảm nhận của giáo viên</span>
+      <h2>Giáo viên nói gì về phương pháp và hệ thống giáo cụ</h2>
+      <p>Trích thư tay của giáo viên sau buổi trải nghiệm hệ thống giáo cụ Phonics Montessori của cô Trang Teresa.</p>
+    </div>
+    <div class="quotes">
+      <figure><blockquote>Dù đã học Montessori và áp dụng ngôn ngữ Montessori tiếng Việt vào lớp học được 10 năm, … mình thực sự ấn tượng với cách sắp xếp khoa học, đẹp của các góc học tập. Mọi thứ được tổng hợp lại rõ ràng, dễ nhìn, khoa học – tôi tin rằng sẽ rất hiệu quả cho tất cả giáo viên và trẻ em …</blockquote><figcaption><b>Trần Thị Hải Phương</b><span>Giáo viên Montessori, 10 năm kinh nghiệm</span></figcaption></figure>
+      <figure><blockquote>Mình rất cảm ơn cô đã hướng dẫn và chia sẻ những kiến thức và kinh nghiệm đáng giá. Cho mình thêm thật nhiều động lực để được chạm vào trẻ và đi cùng trẻ một cách thật happy cùng nhau.</blockquote><figcaption><b>Nguyễn Thị Phương Thảo</b><span>Casa Dei Bambini Nam Định</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 7. MẪU MIỄN PHÍ -->
+<section id="mien-phi" class="x-sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="freebox">
+      <div>
+        <span class="x-eyebrow" style="color:#BDE5C8">Dùng thử trước khi mua</span>
+        <h2>Nhận miễn phí 3 bài giáo án mẫu + Checklist nhóm âm 1</h2>
+        <p>Bài PA 1 · PA 3 · PA 17 của nhóm âm m · a · p và trang checklist tương ứng – đủ để thầy cô dạy thử ngay với trẻ.</p>
+        <div class="free-thumbs">
+          <button type="button" data-gal='[["images/m-ga-pa1.jpg","PA 1 · Meet the Bag – làm quen túi âm m"],["images/m-ga-pa3.jpg","PA 3 · I Spy – chọn vật có âm đầu /m/"],["images/m-ga-pa17.jpg","PA 17 · Pair Up – ghép cặp thẻ cùng âm đầu"],["images/m-cl-nhom1.jpg","Checklist nhóm âm 1 · m a p"]]'><img src="images/m-ga-pa1.jpg" alt="Bài mẫu PA 1" loading="lazy"></button>
+          <button type="button" data-gal='[["images/m-ga-pa3.jpg","PA 3 · I Spy – chọn vật có âm đầu /m/"],["images/m-ga-pa17.jpg","PA 17 · Pair Up – ghép cặp thẻ cùng âm đầu"],["images/m-cl-nhom1.jpg","Checklist nhóm âm 1 · m a p"],["images/m-ga-pa1.jpg","PA 1 · Meet the Bag – làm quen túi âm m"]]'><img src="images/m-ga-pa3.jpg" alt="Bài mẫu PA 3" loading="lazy"></button>
+          <button type="button" data-gal='[["images/m-ga-pa17.jpg","PA 17 · Pair Up – ghép cặp thẻ cùng âm đầu"],["images/m-cl-nhom1.jpg","Checklist nhóm âm 1 · m a p"],["images/m-ga-pa1.jpg","PA 1 · Meet the Bag – làm quen túi âm m"],["images/m-ga-pa3.jpg","PA 3 · I Spy – chọn vật có âm đầu /m/"]]'><img src="images/m-ga-pa17.jpg" alt="Bài mẫu PA 17" loading="lazy"></button>
+          <button type="button" data-gal='[["images/m-cl-nhom1.jpg","Checklist nhóm âm 1 · m a p"],["images/m-ga-pa1.jpg","PA 1 · Meet the Bag – làm quen túi âm m"],["images/m-ga-pa3.jpg","PA 3 · I Spy – chọn vật có âm đầu /m/"],["images/m-ga-pa17.jpg","PA 17 · Pair Up – ghép cặp thẻ cùng âm đầu"]]'><img src="images/m-cl-nhom1.jpg" alt="Checklist nhóm âm 1" loading="lazy"></button>
+        </div>
+        <small>Bộ giáo án đầy đủ 55 bài thuộc Gói 4 · Nhà trường.</small>
+      </div>
+      <form id="freeForm" novalidate>
+        <label>Họ và tên<input type="text" name="name" autocomplete="name" required></label>
+        <label>Số điện thoại (Zalo)<input type="tel" name="phone" autocomplete="tel" inputmode="tel" required></label>
+        <label>Email nhận tài liệu<input type="email" name="email" autocomplete="email" placeholder="ten@gmail.com" required></label>
+        <label class="ck"><input type="checkbox" name="consent" required><span>Tôi đồng ý nhận tài liệu và tư vấn theo <a href="chinh-sach.html#bao-mat" target="_blank">chính sách bảo mật</a>.</span></label>
+        <p class="err" id="freeErr" role="alert" style="color:var(--red);font-size:14px"></p>
+        <button class="btn btn-red" type="submit">Gửi tài liệu mẫu cho tôi</button>
       </form>
-      <div class="free-ok" id="freeOk" hidden><b>Đã gửi! Kiểm tra email của bạn.</b><span>Xem ngay: <a href="images/trang-bai-hoc.jpg" target="_blank">Bài giáo án mẫu</a> · <a href="images/cl-nhom-1.jpg" target="_blank">Checklist nhóm âm vị 1</a></span></div>
-    </div>
-    <a class="school-band" href="nha-truong.html"><span><b>Bạn là nhà trường?</b> Gói 4 · READ ME Nhà trường: giáo án 55 bài + 155 slide, 4 Module đào tạo, 3 tháng giám sát, bản quyền toàn trường. 1.699.000đ của Gói 3 được trừ khi lên Gói 4.</span><i aria-hidden="true">Xem Gói Nhà trường →</i></a>
-  </div>
-</section>
-
-<!-- 8. HỎI ĐÁP + LỜI KÊU GỌI -->
-<section id="hoi-dap" class="section bg-cream">
-  <div class="wrap">
-    <div class="head center"><h2 class="h2">Câu hỏi thường gặp</h2></div>
-    <div class="faq">
-      <details><summary>Tài liệu ở dạng nào, đọc bằng gì?</summary><p>Sách lý thuyết (và giáo án với trường chuyển giao) đọc trực tuyến trong Thư viện của tôi bằng trình đọc ETM Reader trên điện thoại, máy tính bảng hoặc máy tính – không cần cài đặt, không cần tài khoản Google. Bấm nút trong email xác nhận là vào đọc.</p></details>
-      <details><summary>Tôi đọc được trên mấy thiết bị?</summary><p>Tối đa 2 thiết bị của bạn. Trên thiết bị mới, bạn nhập email đã mua để nhận mã đăng nhập 6 số. Nếu đổi máy, thiết bị lâu không dùng sẽ tự được thay.</p></details>
-      <details><summary>Có tải về hoặc in được không?</summary><p>Sách lý thuyết và giáo án đọc trực tuyến, không tải xuống, in hay sao chép để bảo vệ bản quyền. Phonics Checklist và Bộ giáo cụ (file in) được tải và in để dùng trong lớp hoặc tại nhà.</p></details>
-      <details><summary>Buổi đào tạo online 2 giờ của Gói 3 diễn ra thế nào?</summary><p>Buổi học online qua Zoom/Google Meet theo lịch tháng của giảng viên Trang Teresa: cách dạy âm theo phương pháp Montessori, xếp lộ trình và chuẩn bị kệ giáo cụ. Ms. Thư liên hệ báo lịch ngay sau khi bạn thanh toán.</p></details>
-      <details><summary>Tôi đã mua gói thấp hơn, muốn nâng cấp thì sao?</summary><p>Chọn gói cao hơn bằng cùng email. Hệ thống tự trừ số tiền bạn đã trả, bạn chỉ thanh toán phần chênh.</p></details>
-      <details><summary>Chuyển khoản xong mà chưa thấy tài liệu?</summary><p>Thông thường tài liệu mở trong 1–2 phút. Vui lòng chuyển đúng số tài khoản và nội dung trong mã QR. Nếu sau 10 phút chưa nhận email, gọi/Zalo Ms. Thư 0392 387 925 kèm ảnh giao dịch để được kích hoạt ngay.</p></details>
+      <div class="ok" id="freeOk" hidden style="grid-column:1/-1"><b>Đã gửi! Kiểm tra email của bạn.</b> Xem ngay: <a href="mau-mien-phi.html">3 bài giáo án mẫu + Checklist nhóm âm 1</a></div>
     </div>
   </div>
 </section>
 
-<section class="cta">
+<!-- 8. TÁC GIẢ -->
+<section class="x-sec alt">
+  <div class="wrap auth">
+    <img src="images/tac-gia.jpg" alt="Chữ nhám m – a – p trong hệ thống giáo cụ Phonics Montessori" loading="lazy" width="1316" height="598">
+    <div>
+      <span class="x-eyebrow">Tác giả</span>
+      <h2 style="font-size:clamp(24px,3vw,32px);font-weight:800;margin:6px 0 12px">Cô Trang Teresa · English Tree Method</h2>
+      <p>Bộ tài liệu được đúc rút từ lý thuyết và triết lý Montessori qua công việc biên phiên dịch cho các chương trình đào tạo giáo viên 3–6 quốc tế, cùng những gì cô làm mỗi ngày với trẻ: quan sát, thử, điều chỉnh và hệ thống lại thành công cụ.</p>
+      <p>Những người thầy đầu tiên của cô là cô Normi Son – Giám đốc chuyên môn Viện Montessori Việt Nam (MIV), MIV và Hiệp hội Montessori Hoa Kỳ (AMS).</p>
+      <p class="q">“Trước khi trẻ viết, trẻ cần nghe. Trước khi trẻ đọc, trẻ cần biết mỗi con chữ ‘nói’ gì.”</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. HỎI ĐÁP -->
+<section id="hoi-dap" class="x-sec">
   <div class="wrap">
-    <h2 class="h2">Bắt đầu với nhóm âm vị m · a · p ngay tuần này</h2>
-    <p style="font-size:18px;opacity:.95">“Trẻ em là hi vọng, và cũng là lời hứa của nhân loại.” – Maria Montessori</p>
-    <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center"><a class="btn btn-white" href="#bang-gia">Chọn gói</a><a class="btn btn-ghost" href="#mien-phi">Nhận bài mẫu miễn phí</a></div>
+    <div class="x-head c"><span class="x-eyebrow">Hỏi đáp</span><h2>Câu hỏi thường gặp</h2></div>
+    <div class="qa">
+      <details><summary>READ ME là khóa học hay tài liệu?</summary><p>READ ME là bộ tài liệu số để thầy cô tự nghiên cứu và triển khai. Website không bán khóa học video. Khóa đào tạo giáo viên (e-learning, Zoom) của English Tree Method là chương trình riêng – thầy cô quan tâm có thể liên hệ Ms. Thư.</p></details>
+      <details><summary>Giáo cụ có được gửi bản in đến tận nơi không?</summary><p>Không. Hệ thống giáo cụ là file số. Thầy cô tải về, tự in, cắt và ép để dùng trên lớp hoặc ở nhà.</p></details>
+      <details><summary>Tài liệu đọc bằng gì? Đọc trên mấy thiết bị?</summary><p>Sách và bản đồ lộ trình đọc trực tuyến trong “Thư viện của tôi” trên điện thoại, máy tính bảng hoặc máy tính, không cần cài đặt. Mỗi tài khoản dùng tối đa 2 thiết bị; thiết bị mới đăng nhập bằng mã 6 số gửi về email.</p></details>
+      <details><summary>Buổi online 2 giờ trong Gói 3 là gì?</summary><p>Là quà tặng kèm Gói 3: một buổi trực tuyến hướng dẫn cách dùng bộ tài liệu (đọc bản đồ lộ trình, chọn giáo cụ, ghi checklist), tổ chức theo lịch chung hằng tháng. Đây không phải khóa đào tạo. Ms. Thư báo lịch sau khi thầy cô thanh toán.</p></details>
+      <details><summary>Đã mua gói thấp, muốn nâng cấp thì sao?</summary><p>Chọn gói cao hơn bằng cùng email. Hệ thống tự trừ số tiền đã trả, thầy cô chỉ thanh toán phần chênh lệch. Khi trường lên Gói 4, khoản 1.699.000đ của Gói 3 được trừ lại.</p></details>
+      <details><summary>Chuyển khoản xong mà chưa thấy tài liệu?</summary><p>Thông thường thư viện mở trong 1–2 phút. Vui lòng giữ đúng số tài khoản và nội dung trong mã QR. Sau 10 phút chưa nhận email, gọi hoặc Zalo Ms. Thư 0392 387 925 kèm ảnh giao dịch để được hỗ trợ ngay.</p></details>
+    </div>
+    <div class="final">
+      <h3>Bắt đầu từ âm /m/ đầu tiên – với một lộ trình rõ ràng</h3>
+      <div class="cta-row" style="justify-content:center"><a class="btn btn-red" href="#bang-gia">Chọn gói</a><a class="btn btn-outline" href="#mien-phi">Nhận mẫu miễn phí</a></div>
+      <p class="muted" style="color:var(--muted)">“Trẻ em là hi vọng, và cũng là lời hứa của nhân loại.” – Maria Montessori</p>
+    </div>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <div class="col"><b style="font-size:19px">Trang Teresa · English Tree Method</b><span>READ ME – chương trình Ngữ âm (Phonics) theo phương pháp Montessori cho trẻ 3–6 tuổi.</span><span id="legal"></span></div>
-    <div class="col"><b>Hỗ trợ</b><a href="thu-vien.html">Thư viện của tôi</a><a href="nha-truong.html">Gói Nhà trường (chuyển giao)</a><span id="ftContact"></span></div>
-    <div class="col"><b>Chính sách</b><a href="chinh-sach.html#dieu-khoan">Điều khoản sử dụng</a><a href="chinh-sach.html#bao-mat">Chính sách bảo mật</a><a href="chinh-sach.html#hoan-tien">Chính sách hoàn tiền</a></div>
+    <div class="col"><b style="font-size:19px">Trang Teresa · English Tree Method</b><span>READ ME – bộ tài liệu số dạy Ngữ âm (Phonics) theo phương pháp Montessori cho trẻ 3–6 tuổi.</span><span id="legal"></span></div>
+    <div class="col"><b>Hỗ trợ</b><a href="thu-vien.html">Thư viện của tôi</a><a href="nha-truong.html">Gói Nhà trường</a><span id="ftContact"></span></div>
+    <div class="col"><b>Chính sách</b><a href="chinh-sach.html#dieu-khoan">Điều khoản sử dụng</a><a href="chinh-sach.html#bao-mat">Chính sách bảo mật</a></div>
   </div>
   <div class="legal">© 2026 Trang Teresa · English Tree Method. Nội dung được bảo hộ quyền tác giả.</div>
 </footer>
 
 <div class="float" id="float"></div>
-<div class="mbar"><div><b>Gói 3 · Trọn bộ giáo viên</b><small>1.699.000đ · tặng đào tạo online 2 giờ</small></div><a class="btn btn-red btn-sm" href="#bang-gia">Chọn gói</a></div>
+<div class="mbar"><div><b>Bộ tài liệu READ ME</b><small>Tài liệu số · từ 499.000đ</small></div><a class="btn btn-red btn-sm" href="#bang-gia">Chọn gói</a></div>
+<div class="gal" id="gal" hidden role="dialog" aria-modal="true" aria-label="Xem trang mẫu"><button class="x" type="button" data-galx aria-label="Đóng">×</button><button class="pv" type="button" data-galp aria-label="Trang trước">‹</button><img id="galImg" alt=""><div class="cap" id="galCap"></div><div class="ct" id="galCt"></div><button class="nx" type="button" data-galn aria-label="Trang sau">›</button></div>
 
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Xem trang mẫu"><button class="x" type="button" data-lbclose aria-label="Đóng">×</button><figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure></div>
 
@@ -351,6 +317,7 @@
   </div>
 </div>
 
-<script src="app.js?v=11"></script>
+<script src="app.js?v=12"></script>
+<script src="home.js?v=1"></script>
 </body>
 </html>
