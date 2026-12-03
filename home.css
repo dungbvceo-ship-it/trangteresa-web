@@ -253,3 +253,4 @@ table.cmp{width:100%;border-collapse:collapse;font-size:15px}
   .cmp tbody th{font-size:13.5px;line-height:1.35}
 }
 @media (max-width:900px){.cmp thead th.hot br{display:none}}
+@media (max-width:900px){.cmp tbody th small{display:block!important;font-size:11.5px;font-weight:600;color:var(--red-d)}}

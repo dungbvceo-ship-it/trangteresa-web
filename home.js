@@ -47,12 +47,12 @@
   bindGoto(document);
 
   // ---------- Chọn theo nhu cầu ----------
-  var ITEMS = [['Sách lý thuyết và triết lý', '#sp-1'], ['Bản đồ lộ trình 31 blocks', '#sp-2'], ['Hệ thống giáo cụ số', '#sp-3'], ['Phonics Checklist số', '#sp-4'], ['Bộ giáo án Hands Time (55 bài)', '#sp-5'], ['Bài giảng điện tử buổi chiều', '#sp-6']];
+  var ITEMS = [['Sách lý thuyết và triết lý', '#sp-1'], ['Bản đồ lộ trình 31 blocks', '#sp-2'], ['Hệ thống giáo cụ số', '#sp-3'], ['Phonics Checklist số', '#sp-4'], ['Bộ giáo án Hands Time (55 hoạt động Montessori)', '#sp-5'], ['Bài giảng điện tử buổi chiều (115 bài giảng – 3 năm)', '#sp-6']];
   var NEED = {
     1: { tag: 'Gợi ý cho bạn', t: 'Gói 1 · READ ME Nền tảng', p: '499.000đ', d: 'Đọc sách để hiểu Phonics theo Montessori, dùng bản đồ để biết trẻ đang ở đâu và học gì tiếp theo. Nâng cấp bất cứ lúc nào, chỉ trả phần chênh.', has: 2, extra: '', k: 'LT' },
     2: { tag: 'Gợi ý cho bạn', t: 'Gói 2 · READ ME Lớp học', p: '1.299.000đ', d: 'Thêm hệ thống giáo cụ số (32 bộ thẻ, trò chơi) đi đúng tiến trình – tải về, in, cắt, ép để dùng trên lớp.', has: 3, extra: '', k: 'DUO' },
     3: { tag: 'Được chọn nhiều nhất', t: 'Gói 3 · READ ME Trọn bộ giáo viên', p: '1.699.000đ', d: 'Đủ 4 tài liệu cho một giáo viên, thêm checklist số để theo dõi tiến độ từng trẻ.', has: 4, extra: 'Quà tặng: 1 buổi online 2 giờ hướng dẫn dùng bộ tài liệu (theo lịch chung)', k: 'COMBO3' },
-    4: { tag: 'Dành cho nhà trường', t: 'Gói 4 · READ ME Nhà trường', p: 'Liên hệ báo giá', d: 'Đủ 6 tài liệu, thêm bộ giáo án 55 bài và bài giảng buổi chiều, 4 module đào tạo, 3 tháng đồng hành và bản quyền cho mọi giáo viên.', has: 6, extra: '', k: '' }
+    4: { tag: 'Dành cho nhà trường', t: 'Gói 4 · READ ME Nhà trường', p: 'Liên hệ báo giá', d: 'Đủ 6 tài liệu, thêm bộ giáo án 55 hoạt động Montessori và 115 bài giảng buổi chiều cho 3 năm, 4 module đào tạo, 3 tháng đồng hành và bản quyền cho mọi giáo viên.', has: 6, extra: '', k: '' }
   };
   var out = $('#needOut');
   var renderNeed = function (n) {
