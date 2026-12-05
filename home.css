@@ -254,3 +254,33 @@ table.cmp{width:100%;border-collapse:collapse;font-size:15px}
 }
 @media (max-width:900px){.cmp thead th.hot br{display:none}}
 @media (max-width:900px){.cmp tbody th small{display:block!important;font-size:11.5px;font-weight:600;color:var(--red-d)}}
+
+/* KV đầu trang: nền đỏ, ảnh cô và trò áo dài (05/12/2026) */
+.x-hero.kv{background:#C40102 url(images/hero.jpg) no-repeat right center/cover;color:#fff;border-bottom:0}
+.x-hero.kv .wrap:first-child{grid-template-columns:minmax(0,1fr);min-height:560px;padding-top:64px;padding-bottom:40px}
+.x-hero.kv .txt{max-width:560px}
+.x-hero.kv h1{color:#fff}.x-hero.kv h1 em{color:#FFD45C}
+.x-hero.kv .sub{color:rgba(255,255,255,.92)}.x-hero.kv .sub b{color:#fff}
+.x-hero.kv .x-eyebrow{color:#FFD45C}
+.x-hero.kv .who span{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35);color:#fff}
+.x-hero.kv .btn-white{background:#fff;color:var(--red);border:0}.x-hero.kv .btn-white:hover{background:#FFF1EC}
+.x-hero.kv .btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}.x-hero.kv .btn-ghost:hover{background:rgba(255,255,255,.12)}
+.x-hero.kv .note-digital{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.35);color:#fff}.x-hero.kv .note-digital b{color:#FFD45C}
+.x-hero.kv .kv-m{display:none}
+.x-hero.kv .stats div{background:rgba(255,255,255,.96)}
+@media (max-width:1100px){.x-hero.kv{background-position:68% center}.x-hero.kv .txt{max-width:480px}}
+@media (max-width:860px){
+  .x-hero.kv{background-image:none}
+  .x-hero.kv .wrap:first-child{min-height:0;padding-top:0}
+  .x-hero.kv .kv-m{display:block;width:calc(100% + 32px);max-width:none;margin:0 -16px 4px;aspect-ratio:4/3;object-fit:cover;object-position:72% center}
+}
+@media (max-width:860px){.x-hero.kv .kv-m{order:-1}}
+.x-hero.kv{background:linear-gradient(90deg,#C40102 0,#C40102 38%,rgba(196,1,2,0) 58%),url(images/hero.jpg) no-repeat right bottom/auto 100%,#C40102}
+.x-hero.kv .txt{max-width:500px}
+.x-hero.kv h1{font-size:clamp(32px,4vw,50px)}
+@media (max-width:1100px){.x-hero.kv{background:linear-gradient(90deg,#C40102 0,#C40102 45%,rgba(196,1,2,.2) 70%),url(images/hero.jpg) no-repeat 70% bottom/auto 100%,#C40102}}
+@media (max-width:860px){.x-hero.kv{background:#C40102}}
+.x-hero.kv{background:linear-gradient(90deg,#C40102 0,#C40102 36%,rgba(196,1,2,0) 52%),url(images/hero.jpg) no-repeat right bottom/auto 640px,#C40102}
+.x-hero.kv .x-eyebrow{max-width:460px}
+@media (max-width:1100px){.x-hero.kv{background:linear-gradient(90deg,#C40102 0,#C40102 46%,rgba(196,1,2,.15) 66%),url(images/hero.jpg) no-repeat 62% bottom/auto 560px,#C40102}}
+@media (max-width:860px){.x-hero.kv{background:#C40102}}
